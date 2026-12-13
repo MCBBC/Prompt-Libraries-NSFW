@@ -2,7 +2,7 @@
 
 阿燐整理的成人向提示词资料(仅限成年人使用,内容均为成年角色/虚构设定):对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 397 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
+共 398 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/nsfw/collected_refs.jsonl.gz`。
 
 
 ## 1 场景主题(23 条)
@@ -254,10 +254,10 @@
 - **#97 bare back / backless outfit 背部露出** — [Danbooru Wiki (社区维基，无明确开源许可，仅摘要+短标签)](https://danbooru.donmai.us/wiki_pages/bare_back) · 社区维基 · 许可标注:无明确许可(仅摘要/链接)
 - **#268 横乳/下乳/侧谷间对照：露出程度与服装副作用** — [Kawaii Prompt Lab（Sideboob & Underboob Prompt Test）](https://kawaiipromptlab.com/en/tips/sideboob-underboob-test/) · 实测 · 许可标注:未标注
 
-## 5 光影氛围(74 条)
+## 5 光影氛围(75 条)
 
 
-### 5.1 光源与方向(37)
+### 5.1 光源与方向(38)
 
 - **#40 丝绸闺房窗光（CarePhoto 提示词）** — [CarePhoto AI](https://www.carephoto.art/prompt-bank/boudoir-silk-window-light) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.1
 - **#202 光线方向短语与四种胶片调色** — [PicassoIA Blog（5 Camera Angle Prompts for Adult AI Photos）（Lighting Direction & Film Stock）](https://blog.picassoia.com/5-camera-angle-prompts-for-adult-ai-photos) · 教程/文章 · 许可标注:未标注 · 次要子分类:8.3
@@ -296,6 +296,7 @@
 - **#1919 成人向光影氛围（成年角色肖像的“光源句”写法：先写光源在角色的哪一侧，再写阴影软硬；身份设定图用中性光）** — [Lewdora（动漫光线提示指南）](https://www.lewdora.com/guides/anime-ai-lighting-prompts) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.7
 - **#1978 成人向：光照×质感组合（えっち寄り质感/夜景湿润肤质）（成人向）** — [としあきdiffusion Wiki「みんなの呪文広場」](https://wikiwiki.jp/sd_toshiaki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E5%91%AA%E6%96%87%E5%BA%83%E5%A0%B4) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.2
 - **#2014 成人向场景光源实用表：烛光/霓虹/电视光/月光/壁炉 + 三点布光 + 调色** — [HackAIGC（成人向）](https://www.hackaigc.com/blog/cinematic-lighting-prompt-nsfw) · 实测 · 许可标注:未标注
+- **#2022 成人向氛围：剪影逆光+薄纱窗光，用暗示取代直白（成年角色标注）** — [WaifuSynth（成人向）](https://waifusynth.com/zh-hant/nsfw-ai-prompt-guide-tw/) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.5
 
 ### 5.2 时段与天空光(2)
 
